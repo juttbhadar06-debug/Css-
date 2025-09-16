@@ -1,0 +1,343 @@
+/* /* h1{
+    color: blue;
+} */
+ /* h1{
+    color: rgb(157, 130, 181);
+ }
+p{
+    color: chocolate;
+}
+button{
+    color:darkgreen;
+    background-color: antiquewhite;
+}
+h2{
+    color:red;
+} */
+ 
+/* body{
+    background-color: aqua;
+} */
+ /* body{
+    background-color: rgb(3, 221, 221);
+ }
+
+ /* universal selector */
+
+ /* *{
+    color:blue;
+ }
+ /* #headingtwo{
+    color:aqua;
+ } */
+/* .my{
+color: aliceblue;
+}  */
+/* #box{
+    background-color: red;
+    color: white;
+} */
+ /* p{
+    text-align: end;
+ } */
+ /* https://developer.mozilla.org/en-US/ */
+ /* h5{
+    text-align:right;
+text-decoration: underline dotted red;}
+#h1{
+    font-weight: 900;
+}
+#h2{
+    font-weight: 700;
+}
+
+#h3{
+    font-weight: lighter;
+}
+#two{
+    font-style:calc();
+    text-align: start;
+}
+body{
+    background-color: antiquewhite;
+} */
+/* #one{
+font-size: 1500px;;
+text-align: start;
+} */
+ /* #one {
+            color: red;
+            font-size: 50px;
+            font-weight: 900;
+            background-color: #ffecec;
+            text-transform: capitalize;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+           
+        }
+             */
+                 /* <!-- <<<<<<practice question 3>>>>>  --> */
+
+         /* *{
+            padding: 0;
+            margin: 0;
+            color: white;
+
+         }
+          #nav{
+            height:50px;
+            background-color: black;
+
+         }
+         button{
+            background-color: #420eff;
+         }
+         #logo{
+            background-color: brown;
+         }
+         a{
+            margin-right: 200px;
+         } 
+        .contentbox{
+            height: 100px;
+
+        } */
+         /* div{
+            display: inline-block;
+         }
+        #box1 {
+  height: 100px;
+  width: 100px;
+  border: 2px solid black;
+  background-color: red;
+  color: white;
+  display: inline-block;
+  position: sticky;
+   top: 100px;
+   right: 2px;
+   z-index:-2;
+
+}
+
+#box2 {
+  height: 100px;
+  width: 100px;
+  border: 2px dotted black;
+  background-color: green;
+  color: white;
+  display: inline-block;
+  position: relative;
+  right: 100px;
+  bottom: 2px;
+  background-image: url(bmw.jpg);
+}
+
+ #box3 {
+  height: 100px;
+  width: 100px;
+  border: 2px dotted black;
+  background-color: rgba(4, 60, 128,1); /* dark blue 
+  color: white;
+  display: inline;
+  position: fixed;
+  right: 1px;
+  bottom: 2px;
+  z-index: 6;
+} */
+ /* div{
+        display: inline-block;
+        border: 2px solid black;
+        width: 200px;
+        height: 200px;
+ }
+ body{
+    background-image: url(bmw.jpg);
+    background-size: cover;
+ }
+ #box2{
+    background-image: url(bmw.jpg);
+    background-size: cover;
+ } */
+ /* div{
+    height: 100px;
+    width: 100px;
+    background-image: url(bmw.jpg);
+    background-size: cover;
+    color: green;
+    position: absolute;
+    top: 10px;
+    right: 0px;
+ } */
+  /* body{
+   text-align: center;
+  }
+  div{
+   height: 100px;
+   width: 200px;
+   border:2px solid black;
+      display: inline-block;
+
+  }
+  #container{
+   width: 600px;
+   height: 00px;
+   display: flex;
+   flex-direction:row; */
+   /* flex-wrap:wrap ;
+   justify-content:center;
+   align-items: center;
+      align-content: center; */
+  /* }
+  #box1{
+   background-color: brown;
+   /* align-self: flex-start ; 
+  }
+  #box2{
+   background-color: blue;
+  }
+  #box3{
+   background-color: burlywood;
+  }
+  #box4{
+   background-color: chartreuse;
+  }
+  #box5{
+   background-color: darkgreen;
+      align-self:  flex-end; 
+
+  /* }  */
+  /* .navbar{
+   background-color:antiquewhite;
+   display: flex;
+      justify-content:space-evenly;
+
+  }   
+  a{
+   text-decoration: none;
+   
+   
+  }
+  li{
+   list-style-type: none;
+   display: inline;
+  }
+  .outerdiv{
+   height: 600px;
+   width: 600px;;
+   background-color:blue;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+
+  }
+  .inner{
+   height: 200px;
+   width: 200px;
+   background-color: black;
+  } */
+   /* .outer{
+      height:600;
+      width:800px;
+      background-color: brown;
+      justify-content:center;
+      display: flex;
+      justify-items: center;
+      align-items: center;
+   }
+   .inner{
+            
+height: 200px;
+   width: 200px;
+   background-color: black;
+   } */
+    /* div{
+      height: 100px;
+      width: 200px;
+      background-color: aqua;
+      border: 2px solid black;
+      /* transition-property: all; 
+      transition-duration: 2s;
+transition-timing-function: ease-in; */
+/* transition: all ease-in 1s; */
+/* position:absolute;
+left:800px;
+top: 500px;
+animation-name: animation;
+animation-duration: 5s;
+animation-timing-function:ease-in;
+animation-iteration-count: infinite;
+animation-delay: 0s;
+animation-direction:normal; */
+
+
+/* rotate: 90deg;  */
+
+/* font-size: 50px; */
+    
+    /* div:hover{ */
+      /* background-color: brown;
+      color: antiquewhite;
+      font-size: 50px; */
+      /* transform:scaley(1.5);
+      rotate: 90deg;  */
+      /* transform: translatex(200px); */
+      /* transform: translate(50px,20px); */
+      /* transform: skew(45deg);
+  */
+   
+    /* }
+    div:active{
+      background-color: blue;
+    } */
+     /* @keyframes animation{
+from{background-color: blue;
+}to{
+   background-color: brown;
+} */
+     /* @keyframes animation  */
+     /* {from{
+      left: 0px;
+      background-color:yellowgreen;
+      font-size:large;
+     }
+     to{
+      left: 500px;
+      background-color: rgb(53, 53, 113);
+      color: white;
+      font-size: xx-large;
+     }
+      
+     } */
+      /* {
+         0%{
+            left: 0px;
+      background-color:yellowgreen;
+      font-size:large;
+         }
+         50%{
+            background-color:azure;
+         }
+         100%{
+            left: 500px;
+      background-color: rgb(53, 53, 113);
+      color: white;
+      font-size: xx-large;
+     
+         }
+      } */
+       .loader{
+         height: 200px;
+         width: 200px;
+         border-radius: 50%;
+                  border: 10px solid red;
+         border-top: 10px solid black;
+         animation: spin 1s ease-in 5s infinite normal;
+       }
+       @keyframes spin {
+         from{
+            transform: rotate(0deg);
+         }
+         to{
+            transform: rotate(360deg);
+         }
+       }
